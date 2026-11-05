@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-manrope: "Manrope", sans-serif;
+
+  --color-primary: #AE3F4F;
+  --color-secondary: #D1512D;
+  --color-dark: #333333;
+  --color-muted: #808080;
+  --color-light: #F5F5F5;
+  --color-cream: #F8EDE7;
+  --color-card: #F7F5F3;
+}
+
+@layer base {
+  body {
+    @apply font-manrope text-dark;
+  }
+}
