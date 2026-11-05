@@ -10,6 +10,12 @@
   --color-light: #F5F5F5;
   --color-cream: #F8EDE7;
   --color-card: #F7F5F3;
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
 }
 
 @layer base {
