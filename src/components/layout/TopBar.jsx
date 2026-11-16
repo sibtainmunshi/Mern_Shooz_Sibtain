@@ -4,7 +4,7 @@ import { socialLinks } from "../../data/headerData"
 function TopBar() {
   return (
     <div className="hidden border-b border-gray-200 bg-light md:block">
-      <Container className="flex items-center justify-between py-2.5 text-sm">
+      <Container className="flex items-center justify-between py-3 text-sm">
         <p>One Day Delivery Available</p>
 
         <div className="flex items-center gap-8">
