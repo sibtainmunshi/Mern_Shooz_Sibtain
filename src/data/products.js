@@ -65,7 +65,7 @@ export const products = [
     brand: "UrbanStep",
     price: 21,
     oldPrice: null,
-    images: ["/images/products/p7-1.webp", "/images/products/p7-2.webp"],
+    images: ["/images/products/p7-1.webp"],
     tags: ["featured", "new"],
     soldOut: false,
   },

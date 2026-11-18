@@ -38,3 +38,39 @@ export const categoryBanners = [
   { id: 2, eyebrow: "Latest", title: "Women\nCollections", image: catWomen, link: "/shop" },
   { id: 3, eyebrow: "Comfort", title: "Kid\nCollections", image: catKid, link: "/shop" },
 ]
+
+// Images live in public/images/collections/, so they are plain paths
+export const collectionTiles = [
+  { id: 1, title: "Athletic Footwear", count: 8, image: "/images/collections/athletic.webp", link: "/shop" },
+  { id: 2, title: "Luxury Leather Shoes", count: 8, image: "/images/collections/luxury.webp", link: "/shop" },
+  { id: 3, title: "Sustainable Footwear", count: 8, image: "/images/collections/sustainable.webp", link: "/shop" },
+  { id: 4, title: "Sandals & Slides", count: 8, image: "/images/collections/sandals.webp", link: "/shop" },
+]
+
+// "Timeless styles" dark section: 3 cards on the first row, 2 wider cards on the second
+export const styleCards = [
+  { id: 1, eyebrow: "Comfort meets fashion", title: "Discover shoes that look great", image: "/images/styles/style-1.webp", link: "/shop" },
+  { id: 2, eyebrow: "Elevate your look", title: "Find the perfect pair of shoes", image: "/images/styles/style-2.webp", link: "/shop" },
+  { id: 3, eyebrow: "Step into style", title: "The latest trends in footwear", image: "/images/styles/style-3.webp", link: "/shop" },
+  { id: 4, eyebrow: "Shop by brand", title: "Find your favorite brands and styles", image: "/images/styles/style-4.webp", link: "/shop" },
+  { id: 5, eyebrow: "Sale and clearance", title: "Shop our latest deals and discounts", image: "/images/styles/style-5.webp", link: "/shop" },
+]
+
+// "Huge discounts" section: each inner array is one column of product ids
+export const saleColumns = [
+  [5, 6, 7],
+  [8, 9, 10],
+  [1, 3, 4],
+]
+
+export const brandLogos = [1, 11, 2, 3, 5, 6, 7, 8, 9, 10].map((n) => ({
+  id: n,
+  image: `/images/brands/brand-${n}.webp`,
+}))
+
+export const blogPosts = [
+  { id: 1, title: "The Future Of Footwear: A Look Ahead", date: "Oct 28 2024", comments: 0, image: "/images/blog/blog-1.webp" },
+  { id: 2, title: "Eco-Friendly Footwear: Sustainable Style", date: "Oct 28 2024", comments: 0, image: "/images/blog/blog-2.webp" },
+  { id: 3, title: "The Ultimate Guide to Sneaker Care", date: "Oct 17 2024", comments: 0, image: "/images/blog/blog-3.webp" },
+  { id: 4, title: "How to Style Your Favorite Sneakers", date: "Oct 17 2024", comments: 0, image: "/images/blog/blog-4.webp" },
+]
