@@ -69,8 +69,8 @@ export const brandLogos = [1, 11, 2, 3, 5, 6, 7, 8, 9, 10].map((n) => ({
 }))
 
 export const blogPosts = [
-  { id: 1, title: "The Future Of Footwear: A Look Ahead", date: "Oct 28 2024", comments: 0, image: "/images/blog/blog-1.webp" },
-  { id: 2, title: "Eco-Friendly Footwear: Sustainable Style", date: "Oct 28 2024", comments: 0, image: "/images/blog/blog-2.webp" },
-  { id: 3, title: "The Ultimate Guide to Sneaker Care", date: "Oct 17 2024", comments: 0, image: "/images/blog/blog-3.webp" },
-  { id: 4, title: "How to Style Your Favorite Sneakers", date: "Oct 17 2024", comments: 0, image: "/images/blog/blog-4.webp" },
+  { id: 1, slug: "the-future-of-footwear-a-look-ahead", title: "The Future Of Footwear: A Look Ahead", date: "Oct 28 2024", comments: 0, image: "/images/blog/blog-1.webp" },
+  { id: 2, slug: "eco-friendly-footwear-sustainable-style", title: "Eco-Friendly Footwear: Sustainable Style", date: "Oct 28 2024", comments: 0, image: "/images/blog/blog-2.webp" },
+  { id: 3, slug: "the-ultimate-guide-to-sneaker-care", title: "The Ultimate Guide to Sneaker Care", date: "Oct 17 2024", comments: 0, image: "/images/blog/blog-3.webp" },
+  { id: 4, slug: "how-to-style-your-favorite-sneakers", title: "How to Style Your Favorite Sneakers", date: "Oct 17 2024", comments: 0, image: "/images/blog/blog-4.webp" },
 ]

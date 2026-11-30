@@ -1,10 +1,13 @@
 import { Link } from "react-router-dom"
 import { FiEye, FiHeart, FiShoppingCart, FiRepeat } from "react-icons/fi"
+import useAddToCart from "../../hooks/useAddToCart"
 
 function ProductCard({ product }) {
   const { id, title, brand, price, oldPrice, images, soldOut } = product
+  const addToCart = useAddToCart()
 
-  const discount = oldPrice ? Math.round(((oldPrice - price) / oldPrice) * 100) : 0
+  // floor, not round: 21.875% must show as 21%, never overstate a discount
+  const discount = oldPrice ? Math.floor(((oldPrice - price) / oldPrice) * 100) : 0
 
   return (
     <div className="group">
@@ -14,12 +17,14 @@ function ProductCard({ product }) {
           <img
             src={images[0]}
             alt={title}
+            loading="lazy"
             className="h-full w-full object-cover transition duration-500 group-hover:opacity-0"
           />
           {images[1] && (
             <img
               src={images[1]}
               alt=""
+              loading="lazy"
               className="absolute inset-0 h-full w-full object-cover opacity-0 transition duration-500 group-hover:opacity-100"
             />
           )}
@@ -38,6 +43,7 @@ function ProductCard({ product }) {
         {/* Hover action bar */}
         <div className="absolute inset-x-0 bottom-0 flex translate-y-full items-center justify-between bg-white px-4 py-3 transition duration-300 group-hover:translate-y-0">
           <button
+            onClick={() => addToCart(product)}
             disabled={soldOut}
             className="flex items-center gap-2 text-xs font-bold tracking-wider uppercase transition hover:text-primary disabled:cursor-not-allowed disabled:opacity-50"
           >

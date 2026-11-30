@@ -1,16 +1,19 @@
 import { useState } from "react"
 import { Link, NavLink } from "react-router-dom"
+import { useDispatch, useSelector } from "react-redux"
 import { FiSearch, FiUser, FiHeart, FiShoppingBag, FiMenu, FiX, FiChevronDown } from "react-icons/fi"
 import Container from "../common/Container"
 import { navLinks } from "../../data/headerData"
+import { openCart, selectCartCount } from "../../store/cartSlice"
 import logo from "../../assets/logo.png"
 
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const dispatch = useDispatch()
 
-  // abhi fixed numbers, baad mein Redux se aayenge
-  const wishlistCount = 0
-  const cartCount = 1
+  // Read from the Redux store: updates automatically whenever the cart changes
+  const cartCount = useSelector(selectCartCount)
+  const wishlistCount = 0 // wishlist comes next
 
   return (
     <nav className="sticky top-0 z-50 border-b border-gray-100 bg-white">
@@ -72,7 +75,11 @@ function Navbar() {
               {wishlistCount}
             </span>
           </button>
-          <button className="flex items-center gap-1 transition hover:text-primary" aria-label="Cart">
+          <button
+            onClick={() => dispatch(openCart())}
+            className="flex items-center gap-1 transition hover:text-primary"
+            aria-label={`Open cart, ${cartCount} items`}
+          >
             <FiShoppingBag />
             <span className="text-sm">({cartCount})</span>
           </button>

@@ -1,0 +1,113 @@
+[
+  {
+    "id": 1,
+    "slug": "the-future-of-footwear-a-look-ahead",
+    "title": "The Future of Footwear: A Look Ahead",
+    "author": "Qodex Web",
+    "publishedAt": "2024-10-28",
+    "comments": 0,
+    "image": "/images/blog/blog-1.webp",
+    "excerpt": "Smart materials, 3D-printed soles and shoes built around your exact foot. Here is where footwear is heading in the next few years.",
+    "content": [
+      { "type": "p", "text": "Footwear has changed more in the last ten years than in the fifty before it. Brands are no longer just making shoes that look good; they are making shoes that adapt, measure and last longer." },
+      { "type": "h2", "text": "Shoes made for your feet only" },
+      { "type": "p", "text": "Foot-scanning apps and 3D printing are making custom insoles and midsoles affordable. Instead of choosing between a few standard widths, you will soon order a pair shaped around your own scan." },
+      { "type": "quote", "text": "The best shoe is the one you forget you are wearing." },
+      { "type": "h2", "text": "Smarter, lighter materials" },
+      { "type": "p", "text": "Recycled knits, plant-based foams and self-cleaning coatings are moving from concept shoes into everyday sneakers. Expect lighter pairs that keep their shape and comfort for longer." },
+      { "type": "p", "text": "Whatever comes next, the basics stay the same: a good fit, the right support and a style you love to wear every day." }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "eco-friendly-footwear-sustainable-style",
+    "title": "Eco-Friendly Footwear: Sustainable Style",
+    "author": "Qodex Web",
+    "publishedAt": "2024-10-28",
+    "comments": 0,
+    "image": "/images/blog/blog-2.webp",
+    "excerpt": "Sustainable shoes no longer mean giving up on style. Learn what to look for when you want a pair that is kind to the planet.",
+    "content": [
+      { "type": "p", "text": "Every year billions of pairs of shoes end up in landfills. The good news: more brands now design shoes that use fewer resources and last longer." },
+      { "type": "h2", "text": "What to look for" },
+      { "type": "p", "text": "Check the materials first. Recycled polyester, natural rubber, organic cotton and vegetable-tanned leather all have a smaller footprint than their conventional versions." },
+      { "type": "p", "text": "Look at how the shoe is made too. Stitched soles can be repaired, while glued soles are usually thrown away when they wear out." },
+      { "type": "quote", "text": "The most sustainable pair is the one you already own and keep wearing." },
+      { "type": "h2", "text": "Make them last" },
+      { "type": "p", "text": "Rotate between two pairs, clean them regularly and replace insoles instead of the whole shoe. Small habits add months, even years, to a pair's life." }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "the-ultimate-guide-to-sneaker-care",
+    "title": "The Ultimate Guide to Sneaker Care",
+    "author": "Qodex Support",
+    "publishedAt": "2024-10-17",
+    "comments": 0,
+    "image": "/images/blog/blog-3.webp",
+    "excerpt": "Keep your sneakers looking fresh for longer with a simple cleaning routine, the right tools and a few smart storage tips.",
+    "content": [
+      { "type": "p", "text": "A clean pair of sneakers makes any outfit look better. The trick is cleaning them gently and often, instead of scrubbing hard once a year." },
+      { "type": "h2", "text": "A simple cleaning routine" },
+      { "type": "p", "text": "Remove the laces and insoles. Brush off dry dirt with a soft brush, then clean the upper with warm water and a little mild soap. Use a separate brush for the sole." },
+      { "type": "p", "text": "Never put leather or suede sneakers in the washing machine, and avoid direct heat when drying. Stuff them with paper so they keep their shape." },
+      { "type": "quote", "text": "Clean a little, often. Your sneakers will thank you." },
+      { "type": "h2", "text": "Storage tips" },
+      { "type": "p", "text": "Keep sneakers in a cool, dry place away from sunlight, which yellows white soles. Shoe trees or paper inside help prevent creasing." }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "how-to-style-your-favorite-sneakers",
+    "title": "How to Style Your Favorite Sneakers",
+    "author": "Qodex Web",
+    "publishedAt": "2024-10-17",
+    "comments": 0,
+    "image": "/images/blog/blog-4.webp",
+    "excerpt": "From office casual to weekend plans, one great pair of sneakers can work with almost everything. Here is how to wear them well.",
+    "content": [
+      { "type": "p", "text": "Sneakers are no longer just for the gym. With the right outfit they work at the office, at dinner and on weekend trips." },
+      { "type": "h2", "text": "Keep it clean and simple" },
+      { "type": "p", "text": "White or neutral sneakers go with nearly everything. Pair them with straight or slim trousers that end just above the shoe so the sneakers stay visible." },
+      { "type": "h2", "text": "Match the occasion" },
+      { "type": "p", "text": "For a smart look, choose leather sneakers with a minimal design and wear them with chinos and a shirt. For the weekend, chunky or colorful pairs add personality to jeans and a tee." },
+      { "type": "quote", "text": "When in doubt, let the sneakers be the one bold piece of the outfit." }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "the-evolution-of-footwear-a-brief-history",
+    "title": "The Evolution of Footwear: A Brief History",
+    "author": "Qodex Web",
+    "publishedAt": "2024-10-17",
+    "comments": 0,
+    "image": "/images/blog/blog-5.webp",
+    "excerpt": "From simple leather wraps to high-tech running shoes, footwear has a long story. A quick walk through the biggest changes.",
+    "content": [
+      { "type": "p", "text": "People have protected their feet for thousands of years. The earliest shoes were simple wraps of leather or woven plant fibres." },
+      { "type": "h2", "text": "From handmade to mass-produced" },
+      { "type": "p", "text": "For centuries every pair was made by hand. The industrial revolution brought machines that could stitch soles and cut leather quickly, making shoes affordable for everyone." },
+      { "type": "h2", "text": "The rise of the sneaker" },
+      { "type": "p", "text": "Vulcanised rubber in the 19th century made flexible, quiet soles possible. That invention led to canvas plimsolls, basketball shoes and, eventually, the running shoes we wear today." },
+      { "type": "quote", "text": "Every pair you wear carries a little piece of that history." }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "finding-the-perfect-fit-a-shoe-buying-guide",
+    "title": "Finding the Perfect Fit: A Shoe Buying Guide",
+    "author": "Qodex Support",
+    "publishedAt": "2024-09-26",
+    "comments": 0,
+    "image": "/images/blog/blog-6.webp",
+    "excerpt": "A shoe that fits well feels good from the first step. Follow these simple tips to find the right size every time.",
+    "content": [
+      { "type": "p", "text": "Most people wear shoes that are slightly the wrong size. A good fit prevents blisters, sore feet and shoes that wear out too fast." },
+      { "type": "h2", "text": "Measure the right way" },
+      { "type": "p", "text": "Measure your feet in the evening, when they are at their largest, and measure both feet: one is usually a little bigger. Always choose the size for the bigger foot." },
+      { "type": "h2", "text": "Check these three points" },
+      { "type": "p", "text": "Leave about a thumb's width between your longest toe and the front of the shoe. Your heel should not slip when you walk, and the widest part of your foot should sit comfortably at the widest part of the shoe." },
+      { "type": "quote", "text": "If a shoe is not comfortable in the store, it will not get better at home." }
+    ]
+  }
+]

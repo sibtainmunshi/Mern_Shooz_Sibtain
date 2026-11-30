@@ -1,0 +1,595 @@
+[
+  {
+    "id": 1,
+    "title": "Chunky Platform Sandals",
+    "slug": "chunky-platform-sandals",
+    "brand": "BoldWalks",
+    "type": "Sandals",
+    "collections": [
+      "boots-for-every-occasion",
+      "sandals-slides",
+      "sneakerheads-haven"
+    ],
+    "price": 25,
+    "oldPrice": 32,
+    "soldOut": false,
+    "sizes": [],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Casual",
+      "Chunky",
+      "Platform",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p1-1.webp",
+      "/images/products/p1-2.webp",
+      "/images/products/p1-3.webp",
+      "/images/products/p1-4.webp"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Lightweight Running Shoes",
+    "slug": "lightweight-running-shoes",
+    "brand": "SprintMax",
+    "type": "Running Shoes",
+    "collections": [
+      "athletic-footwear",
+      "boots-for-every-occasion",
+      "sandals-slides",
+      "sneakerheads-haven"
+    ],
+    "price": 0,
+    "oldPrice": null,
+    "soldOut": true,
+    "sizes": [],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Lightweight",
+      "Men",
+      "Performance",
+      "Running"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p2-1.webp",
+      "/images/products/p2-2.webp",
+      "/images/products/p2-3.webp",
+      "/images/products/p2-4.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Vintage Suede Loafers",
+    "slug": "vintage-suede-loafers",
+    "brand": "RetroSole",
+    "type": "Loafers",
+    "collections": [
+      "athletic-footwear",
+      "luxury-leather-shoes",
+      "sneakerheads-haven"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Classic",
+      "Men",
+      "Suede",
+      "Vintage"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p3-1.webp",
+      "/images/products/p3-2.webp",
+      "/images/products/p3-3.webp",
+      "/images/products/p3-4.webp"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Vegan Leather Combat Boots",
+    "slug": "vegan-leather-combat-boots",
+    "brand": "EcoStride",
+    "type": "Boots",
+    "collections": [
+      "athletic-footwear",
+      "luxury-leather-shoes",
+      "sneakerheads-haven"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": true,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Combat",
+      "Eco-Friendly",
+      "Vegan",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p4-1.webp",
+      "/images/products/p4-2.webp",
+      "/images/products/p4-3.webp",
+      "/images/products/p4-4.webp"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Classic White Tennis Sneakers",
+    "slug": "classic-white-tennis-sneakers",
+    "brand": "SportyFeet",
+    "type": "Sneakers",
+    "collections": [
+      "boots-for-every-occasion",
+      "sandals-slides",
+      "sneakerheads-haven"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Classic",
+      "Tennis",
+      "Unisex",
+      "White"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p5-1.webp",
+      "/images/products/p5-2.webp",
+      "/images/products/p5-3.webp",
+      "/images/products/p5-4.webp"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Waterproof Hiking Boots",
+    "slug": "waterproof-hiking-boots",
+    "brand": "TrailGear",
+    "type": "Hiking Boots",
+    "collections": [
+      "luxury-leather-shoes",
+      "sneakerheads-haven"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Burgundy",
+      "Camel",
+      "Chili",
+      "Forest",
+      "Fuchsia",
+      "Grey",
+      "Hibiscus",
+      "Ivory",
+      "Mango",
+      "Mulberry",
+      "Terracotta",
+      "White"
+    ],
+    "materials": [],
+    "tags": [
+      "Hiking",
+      "Outdoor",
+      "Unisex",
+      "Waterproof"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p6-1.webp",
+      "/images/products/p6-2.webp",
+      "/images/products/p6-3.webp",
+      "/images/products/p6-4.webp"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Classic Leather Sneakers",
+    "slug": "classic-leather-sneakers",
+    "brand": "UrbanStep",
+    "type": "Sneakers",
+    "collections": [
+      "athletic-footwear",
+      "boots-for-every-occasion",
+      "sneakerheads-haven"
+    ],
+    "price": 21,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Casual",
+      "Comfort",
+      "Leather",
+      "Men",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p7-1.webp",
+      "/images/products/p7-2.webp",
+      "/images/products/p7-3.webp",
+      "/images/products/p7-4.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "High-Top Canvas Sneakers",
+    "slug": "high-top-canvas-sneakers",
+    "brand": "TrendyFeet",
+    "type": "Sneakers",
+    "collections": [
+      "athletic-footwear",
+      "boots-for-every-occasion",
+      "sandals-slides",
+      "sneakerheads-haven"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [],
+    "colors": [],
+    "materials": [
+      "Material 1",
+      "Material 2",
+      "Material 3",
+      "Material 4"
+    ],
+    "tags": [
+      "Canvas",
+      "High-Top",
+      "Street Style",
+      "Unisex"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p8-1.webp",
+      "/images/products/p8-2.webp",
+      "/images/products/p8-3.webp",
+      "/images/products/p8-4.webp"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Breathable Mesh Slip-Ons",
+    "slug": "breathable-mesh-slip-ons",
+    "brand": "AirWalk",
+    "type": "Slip-Ons",
+    "collections": [
+      "boots-for-every-occasion",
+      "sneakerheads-haven"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Breathable",
+      "Mesh",
+      "Slip-On",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p9-1.webp",
+      "/images/products/p9-2.webp",
+      "/images/products/p9-3.webp",
+      "/images/products/p9-4.webp"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Premium Leather Chelsea Boots",
+    "slug": "premium-leather-chelsea-boots",
+    "brand": "LuxeFeet",
+    "type": "Boots",
+    "collections": [
+      "luxury-leather-shoes",
+      "sneakerheads-haven"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Chelsea",
+      "Leather",
+      "Men",
+      "Premium"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p10-1.webp",
+      "/images/products/p10-2.webp",
+      "/images/products/p10-3.webp",
+      "/images/products/p10-4.webp"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Ultra-Soft House Slippers",
+    "slug": "ultra-soft-house-slippers",
+    "brand": "CozySteps",
+    "type": "Slippers",
+    "collections": [
+      "luxury-leather-shoes"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Comfort",
+      "House",
+      "Men",
+      "Slippers",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p11-1.webp",
+      "/images/products/p11-2.webp",
+      "/images/products/p11-3.webp",
+      "/images/products/p11-4.webp"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Minimalist Sandals with Ankle Strap",
+    "slug": "minimalist-sandals-with-ankle-strap",
+    "brand": "SimplyShoes",
+    "type": "Sandals",
+    "collections": [
+      "sandals-slides"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Casual",
+      "Minimalist",
+      "Sandals",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p12-1.webp",
+      "/images/products/p12-2.webp",
+      "/images/products/p12-3.webp",
+      "/images/products/p12-4.webp"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Cushioned Trail Running Shoes",
+    "slug": "cushioned-trail-running-shoes",
+    "brand": "TrailGear",
+    "type": "Running Shoes",
+    "collections": [
+      "athletic-footwear",
+      "boots-for-every-occasion",
+      "sandals-slides"
+    ],
+    "price": 15,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Cushioned",
+      "Durable",
+      "Men",
+      "Trail",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p13-1.webp",
+      "/images/products/p13-2.webp",
+      "/images/products/p13-3.webp",
+      "/images/products/p13-4.webp"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Elegant Block Heel Pumps",
+    "slug": "elegant-block-heel-pumps",
+    "brand": "LuxeFeet",
+    "type": "Pumps",
+    "collections": [
+      "boots-for-every-occasion"
+    ],
+    "price": 15,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Block Heel",
+      "Elegant",
+      "Formal",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p14-1.webp",
+      "/images/products/p14-2.webp",
+      "/images/products/p14-3.webp",
+      "/images/products/p14-4.webp"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Slip-Resistant Work Shoes",
+    "slug": "slip-resistant-work-shoes",
+    "brand": "ProSteps",
+    "type": "Work Shoes",
+    "collections": [
+      "athletic-footwear",
+      "luxury-leather-shoes"
+    ],
+    "price": 20,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Men",
+      "Safe",
+      "Slip-Resistant",
+      "Women",
+      "Work"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p15-1.webp",
+      "/images/products/p15-2.webp",
+      "/images/products/p15-3.webp",
+      "/images/products/p15-4.webp"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Sparkling Party Heels",
+    "slug": "sparkling-party-heels",
+    "brand": "GlamStep",
+    "type": "Heels",
+    "collections": [
+      "luxury-leather-shoes",
+      "sandals-slides"
+    ],
+    "price": 21,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Heels",
+      "Party",
+      "Sparkling",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p16-1.webp",
+      "/images/products/p16-2.webp",
+      "/images/products/p16-3.webp",
+      "/images/products/p16-4.webp"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Soft Leather Moccasins",
+    "slug": "soft-leather-moccasins",
+    "brand": "ComfortCreek",
+    "type": "Moccasins",
+    "collections": [
+      "athletic-footwear",
+      "luxury-leather-shoes",
+      "sandals-slides"
+    ],
+    "price": 25,
+    "oldPrice": null,
+    "soldOut": false,
+    "sizes": [],
+    "colors": [],
+    "materials": [],
+    "tags": [
+      "Comfort",
+      "Leather",
+      "Men",
+      "Soft",
+      "Women"
+    ],
+    "description": "Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris. Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui. Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Maecenas malesuada. Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci, ac placerat dolor lectus quis orci. Phasellus consectetuer vestibulum elit. Aenean tellus metus, bibendum sed, posuere ac, mattis non, nunc. Vestibulum fringilla pede sit amet augue. In turpis. Pellentesque posuere.",
+    "createdAt": "2024-09-09",
+    "images": [
+      "/images/products/p17-1.webp",
+      "/images/products/p17-2.webp",
+      "/images/products/p17-3.webp",
+      "/images/products/p17-4.webp"
+    ]
+  }
+]

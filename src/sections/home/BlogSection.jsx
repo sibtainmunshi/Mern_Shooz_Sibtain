@@ -31,7 +31,7 @@ function BlogSection() {
 
         <div className="mt-10 grid gap-[30px] lg:mt-12 lg:grid-cols-2">
           {/* Big featured post: text sits on top of the image */}
-          <Link to={`/blog/${featured.id}`} className="group relative block aspect-[3/2] overflow-hidden">
+          <Link to={`/blog/${featured.slug}`} className="group relative block aspect-[3/2] overflow-hidden">
             <img
               src={featured.image}
               alt={featured.title}
@@ -47,7 +47,7 @@ function BlogSection() {
           {/* Three small posts stacked */}
           <div className="flex flex-col justify-between gap-6">
             {others.map((post) => (
-              <Link key={post.id} to={`/blog/${post.id}`} className="group flex items-center gap-5 lg:gap-7">
+              <Link key={post.id} to={`/blog/${post.slug}`} className="group flex items-center gap-5 lg:gap-7">
                 <div className="aspect-[3/2] w-[140px] shrink-0 overflow-hidden sm:w-[210px]">
                   <img
                     src={post.image}
